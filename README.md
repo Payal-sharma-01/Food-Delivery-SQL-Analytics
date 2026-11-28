@@ -1,38 +1,59 @@
-# 🍔 Food Delivery Business Analytics Project
+# Food Delivery Business Analytics | SQL Project
 
-## 📌 Project Overview
-This project analyzes food delivery business data using SQL to generate meaningful business insights and support data-driven decision-making.
+## Project Overview
 
-## 🎯 Project Objectives
-- Analyze total orders and revenue.
-- Identify top-performing restaurants.
-- Understand customer ordering behavior.
-- Evaluate delivery performance.
-- Generate business insights using SQL.
+This project focuses on analyzing food delivery business data using SQL queries to understand business performance, customer behavior, restaurant operations, order trends, and revenue patterns.
 
-## 🛠️ Tools & Technologies
+The objective is to extract meaningful business insights and support data-driven decision-making through SQL analysis.
+
+## Analysis Areas
+
+- Customer Analysis
+- Restaurant Analysis
+- Food & Menu Analysis
+- Order Analysis
+- Delivery Analysis
+- Payment Analysis
+- Sales & Revenue Analysis
+
+## Tools Used
+
 - SQL
-- Database Management
-- GitHub
+- Relational Database Queries
+- MySQL (if applicable)
 
-## 📂 Project Files
-- **Food_Delivery_Analysis.sql** – SQL queries used for business analysis.
-- **Food_Delivery_Analytics_Report.pdf** – Detailed project report and analysis findings.
+## Project Work
 
-## 📊 Analysis Areas
-1. Order Analysis
-2. Revenue Analysis
-3. Customer Analysis
-4. Restaurant Performance
-5. Delivery Performance
+This project includes SQL queries designed to explore food delivery business data, solve business-related questions, and generate meaningful insights.
 
-## 💡 Key Learnings
-- SQL querying and data analysis.
-- Business performance evaluation.
-- Data-driven decision-making.
-- Analytical problem-solving.
+The analysis involves:
 
-## 👩‍💻 Author
-**Payal Sharma**
+- Data retrieval and filtering
+- Joins and table relationships
+- Aggregate functions
+- GROUP BY and ORDER BY
+- Subqueries
+- Business performance analysis
 
-⭐ Thank you for visiting my project!
+## Learning Outcomes
+
+- Practiced SQL queries for business analysis
+- Improved understanding of relational databases
+- Worked with joins, aggregate functions, and subqueries
+- Analyzed customer, restaurant, and order data
+- Developed analytical and problem-solving skills
+
+## Project Files
+
+- SQL File – Food Delivery Business Analytics Project
+- PDF Report – Project documentation and analysis
+
+## Related Excel Dashboard
+
+This SQL analysis is complemented by an interactive Microsoft Excel dashboard to visualize food delivery business performance through charts, KPIs, and business insights.
+
+**Excel Dashboard:** [Food Delivery Excel Dashboard](https://github.com/Payal-sharma-01/Food-Delivery-Excel-Dashboard)
+
+---
+
+Created as part of my Data Analytics learning journey.
